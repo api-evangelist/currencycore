@@ -64,22 +64,27 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CurrencyCore provides an edge-native currency exchange, purchasing power parity (PPP), and foreign exchange analytics platform covering over 170 currencies. It offers real-time and historical rates, AI‑enhanced insights, and a streaming MCP interface for seamless integration into financial, e‑commerce, and data‑driven applications.
+CurrencyCore provides a comprehensive currency intelligence platform offering real‑time and historical exchange rates for over 160 fiat currencies, purchasing‑power‑parity data for 197 countries, and advanced FX analytics. Developers can access REST endpoints, an MCP server with 14 tools, and AI‑driven natural‑language queries. Free tier includes 1,000 API requests and 100 AI credits per month, with SDKs for TypeScript, Python, Dart, Kotlin, and Swift.
 
-**Areas:** Finance · Currency · Exchange · Analytics · API
+**Areas:** Company · Currency · Finance · API · Data
 
 ## CurrencyCore on APIs.io
 
 Everything profiled for CurrencyCore is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/currencycore/](https://apis.io/providers/currencycore/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [CurrencyCore API](https://apis.io/apis/currencycore/currencycore-api/) — Edge-native currency exchange, PPP, and FX analytics API.
-- [CurrencyCore API API](https://apis.io/apis/currencycore/currencycore-api-api/) — Edge-native currency exchange, PPP, and FX analytics API. Authenticate with `Authorization: Bearer ` or the `x-api-key` header.
+- [CurrencyCore Currency Core API](https://apis.io/apis/currencycore/currencycore-currencycore-api/) — The CurrencyCore API from CurrencyCore, for currencycore.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [CurrencyCore Agentic Access](https://apis.io/agentic-access/currencycore/currencycore-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -140,33 +145,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.0** — strong · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 60.6** — strong · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 60.3 |
+| Discoverability | 71.7 |
+| Contract quality | 70.9 |
 | Contract governance | 79.1 |
 | Operational transparency | 45.7 |
 | Developer ergonomics | 50.0 |
 | Access clarity | 48.5 |
 
-**Agent readiness 37.2** — agent-ready
+**Agent readiness 56.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -174,15 +179,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 23.1** — Securities & Market Data
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/currencycore/](https://apis.io/providers/currencycore/).
 
