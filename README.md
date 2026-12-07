@@ -64,17 +64,25 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CurrencyCore provides a comprehensive currency intelligence platform offering real‑time and historical exchange rates for over 160 fiat currencies, purchasing‑power‑parity data for 197 countries, and advanced FX analytics. Developers can access REST endpoints, an MCP server with 14 tools, and AI‑driven natural‑language queries. Free tier includes 1,000 API requests and 100 AI credits per month, with SDKs for TypeScript, Python, Dart, Kotlin, and Swift.
+CurrencyCore provides an edge-native currency exchange, purchasing power parity (PPP), and foreign exchange analytics platform covering over 170 currencies. It offers real-time and historical rates, AI‑enhanced insights, and a streaming MCP interface for seamless integration into financial, e‑commerce, and data‑driven applications.
 
-**Areas:** Company · Currency · Finance · API · Data
+**Areas:** Finance · Currency · Exchange · Analytics · API
 
 ## CurrencyCore on APIs.io
 
 Everything profiled for CurrencyCore is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/currencycore/](https://apis.io/providers/currencycore/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (9)
 
-- [CurrencyCore Currency Core API](https://apis.io/apis/currencycore/currencycore-currencycore-api/) — The CurrencyCore API from CurrencyCore, for currencycore.
+- [CurrencyCore API](https://apis.io/apis/currencycore/currencycore-api/) — Edge-native currency exchange, PPP, and FX analytics API.
+- [CurrencyCore AI API](https://apis.io/apis/currencycore/currencycore-ai-api/) — Natural-language currency questions answered from the same deterministic reference data and tools.
+- [CurrencyCore Analytics API](https://apis.io/apis/currencycore/currencycore-analytics-api/) — Quantitative FX analytics: annualized volatility, Pearson correlation, maximum drawdown, safe-haven scoring, and mean reversion.
+- [CurrencyCore Conversion API](https://apis.io/apis/currencycore/currencycore-conversion-api/) — Convert an amount between two currencies, optionally adjusted for purchasing power parity.
+- [CurrencyCore Currency Core API](https://apis.io/apis/currencycore/currencycore-currencycore-api/) — The CurrencyCore API from CurrencyCore — 15 operation(s) for currencycore.
+- [CurrencyCore History API](https://apis.io/apis/currencycore/currencycore-history-api/) — Dense historical FX series and analysis (trend, change, strength, movers) back to 1949 where the pair exists.
+- [CurrencyCore Purchasing power parity API](https://apis.io/apis/currencycore/currencycore-purchasing-power-parity-api/) — IMF World Economic Outlook PPP conversion factors, historical factors, and country comparisons.
+- [CurrencyCore Rates API](https://apis.io/apis/currencycore/currencycore-rates-api/) — Current reference-rate snapshots for USD or any base currency, sourced from the European Central Bank.
+- [CurrencyCore Reference data API](https://apis.io/apis/currencycore/currencycore-reference-data-api/) — Public, unmetered ISO 4217 currencies and ISO 3166 countries with their official currencies.
 
 ### Published properties
 
@@ -103,18 +111,27 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Currencycore Context](https://apis.io/jsonld/currencycore/currencycore-context/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [CurrencyCore Provider Overlay](https://apis.io/overlays/currencycore/currencycore-provider-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
+- [CurrencyCore — provider rules](https://apis.io/rules/currencycore/currencycore-provider-rules/)
 - [CurrencyCore API Rules](https://apis.io/rules/currencycore/currencycore-rules/)
 
-#### Security (2)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [CurrencyCore Authentication](https://apis.io/security/currencycore/currencycore-authentication/)
 - [CurrencyCore Domain Security](https://apis.io/security/currencycore/currencycore-domain-security/)
+- [CurrencyCore Trust Center](https://apis.io/security/currencycore/currencycore-trust-center/)
+- [CurrencyCore Vulnerability Disclosure](https://apis.io/security/currencycore/currencycore-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -135,42 +152,48 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://currency-core.com)
 - [Documentation](https://currency-core.com/docs)
 - [Getting started](https://currency-core.com/docs/getting-started/)
-- [API reference](https://currency-core.com/docs/api/)
+- [API reference](https://currency-core.com/docs/openapi/)
 - [Pricing](https://currency-core.com/pricing/)
+- [Sign up](https://app.currency-core.com/signup)
+- [Support](https://currency-core.com/docs/guides/support/)
 - [Changelog](https://currency-core.com/docs/guides/changelog/)
 - [Blog](https://currency-core.com/blog/)
+- [Security](https://currency-core.com/security/)
+- [Compliance](https://currency-core.com/trust/#compliance)
+- [Trust centre](https://currency-core.com/trust/)
 - [Terms of service](https://currency-core.com/terms/)
 - [Privacy policy](https://currency-core.com/privacy/)
+- [GitHub](https://github.com/CurrencyCore)
 - [Status](https://currency-core.com/status/)
 
 ## API Evangelist rating
 
-**Kin Score 60.6** — strong · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 90.6** — exemplar · rubric 0.27.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
-| Contract quality | 70.9 |
-| Contract governance | 79.1 |
-| Operational transparency | 45.7 |
-| Developer ergonomics | 50.0 |
-| Access clarity | 48.5 |
+| Discoverability | 83.9 |
+| Contract quality | 66.8 |
+| Contract governance | 91.2 |
+| Operational transparency | 83.7 |
+| Developer ergonomics | 92.1 |
+| Access clarity | 88.9 |
 
-**Agent readiness 56.9** — agent-ready (gated down from agent-native)
+**Agent readiness 63.6** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | documented (partial credit) |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
-| Rate Limit Signal | documented (partial credit) |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -182,12 +205,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 70.4** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/currencycore/](https://apis.io/providers/currencycore/).
 
