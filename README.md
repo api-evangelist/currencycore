@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CurrencyCore provides an edge-native currency exchange, purchasing power parity (PPP), and foreign exchange analytics platform covering over 170 currencies. It offers real-time and historical rates, AI‑enhanced insights, and a streaming MCP interface for seamless integration into financial, e‑commerce, and data‑driven applications.
+CurrencyCore provides an edge‑native currency exchange, purchasing power parity (PPP), and foreign exchange analytics platform covering over 170 currencies. It offers real‑time and historical rates, AI‑enhanced insights, and a streaming MCP interface for seamless integration into financial, e‑commerce, and data‑driven applications. The service delivers deterministic reference data, advanced analytics such as volatility, correlation, and safe‑haven scoring, as well as conversion tools adjusted for PPP, enabling developers to build robust financial products and pricing engines.
 
 **Areas:** Finance · Currency · Exchange · Analytics · API
 
@@ -94,15 +94,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [CurrencyCore Agentic Access](https://apis.io/agentic-access/currencycore/currencycore-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
+- [AiResponse](https://apis.io/schemas/currencycore/currencycore-ai-response/)
 - [ConvertResponse](https://apis.io/schemas/currencycore/currencycore-convert-response/)
+- [CountriesResponse](https://apis.io/schemas/currencycore/currencycore-countries-response/)
+- [CurrenciesResponse](https://apis.io/schemas/currencycore/currencycore-currencies-response/)
 - [DrawdownResponse](https://apis.io/schemas/currencycore/currencycore-drawdown-response/)
 - [HistoryAnalysisResponse](https://apis.io/schemas/currencycore/currencycore-history-analysis-response/)
 - [MeanReversionResponse](https://apis.io/schemas/currencycore/currencycore-mean-reversion-response/)
 - [PppAnalysisResponse](https://apis.io/schemas/currencycore/currencycore-ppp-analysis-response/)
+- [RatesByBaseResponse](https://apis.io/schemas/currencycore/currencycore-rates-by-base-response/)
+- [RatesResponse](https://apis.io/schemas/currencycore/currencycore-rates-response/)
 - [SafeHavenResponse](https://apis.io/schemas/currencycore/currencycore-safe-haven-response/)
 
 #### JSON-LD (1)
@@ -168,18 +173,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 90.6** — exemplar · rubric 0.27.0 · scored 2026-12-07
+**Kin Score 84.3** — exemplar · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 83.9 |
-| Contract quality | 66.8 |
-| Contract governance | 91.2 |
-| Operational transparency | 83.7 |
+| Discoverability | 91.1 |
+| Contract quality | 74.7 |
+| Contract governance | 30.3 |
+| Operational transparency | 83.3 |
 | Developer ergonomics | 92.1 |
-| Access clarity | 88.9 |
+| Access clarity | 80.9 |
 
-**Agent readiness 63.6** — agent-native
+**Agent readiness 63.3** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -195,7 +200,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -205,6 +210,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 70.4** — Securities & Market Data
 
